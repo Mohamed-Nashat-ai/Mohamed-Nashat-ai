@@ -21,8 +21,8 @@ class MohamedNashat:
     def __init__(self):
         self.name        = "Mohamed Nashat"
         self.role        = "Computer Science Student | AI Enthusiast"
-        self.university  = "Menoufia University – Faculty of Computers"
-        self.year        = "2nd Year"
+        self.university  = "Menoufia University – Faculty of Computers & information"
+        self.year        = "3nd Year"
         self.location    = "Egypt 🇪🇬"
         self.currently   = "Learning AI & Data Science @ INSTANT Diploma"
         self.goal        = "Become an AI Engineer 🚀"
@@ -137,7 +137,7 @@ me.say_hi()
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-nashat-712954336)
-[![Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
+[![Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mnashat590@gmail.com)
 
 </div>
 
