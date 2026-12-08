@@ -14,7 +14,7 @@
 
 ---
 
-## 🧠 About Me
+##  About Me
 
 ```python
 class MohamedNashat:
@@ -36,16 +36,16 @@ me.say_hi()
 
 ---
 
-## 🚀 What I'm Working On
+##  What I'm Working On
 
-- 🤖 **AI & Data Science Diploma** — Building real-world projects in ML, Deep Learning & NLP
-- 🐍 **Mastering Python** for AI/ML development
-- 📊 **Learning** Data Analysis with NumPy & Pandas
-- 🌱 **Exploring** Machine Learning algorithms from scratch
+- **AI & Data Science Diploma** — Building real-world projects in ML, Deep Learning & NLP
+- **Mastering Python** for AI/ML development
+- **Learning** Data Analysis with NumPy & Pandas
+- **Exploring** Machine Learning algorithms from scratch
 
 ---
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
 <div align="center">
 
@@ -76,9 +76,9 @@ me.say_hi()
 
 ---
 
-## 📂 Featured Projects
+##  Featured Projects
 
-> 🔨 Projects are being built as part of my AI learning journey — stay tuned!
+>  Projects are being built as part of my AI learning journey — stay tuned!
 
 | # | Project | Description | Tech | Status |
 |---|---------|-------------|------|--------|
@@ -91,14 +91,14 @@ me.say_hi()
 
 ---
 
-## 📚 Currently Studying
+##  Currently Studying
 
 ```
 ✅ Python Fundamentals & OOP
 ✅ Data Structures & Algorithms
-🔄 Mathematics for AI (Linear Algebra, Statistics, Probability)
-🔄 Data Analysis with NumPy & Pandas
-⏳ Machine Learning Algorithms
+✅ Mathematics for AI (Linear Algebra, Statistics, Probability)
+✅ Data Analysis with NumPy & Pandas
+🔄 Machine Learning Algorithms
 ⏳ Deep Learning & Neural Networks
 ⏳ Computer Vision & NLP
 ⏳ LLMs & Generative AI
@@ -106,7 +106,7 @@ me.say_hi()
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -123,9 +123,9 @@ me.say_hi()
 
 ---
 
-## 🎯 2025–2026 Goals
+## 🎯 2026–2027 Goals
 
-- [ ] 🐍 Master Python for AI/ML
+- [✅] 🐍 Master Python for AI/ML
 - [ ] 📊 Complete AI & Data Science Diploma (INSTANT)
 - [ ] 🏆 Participate in first Kaggle Competition
 - [ ] 🤖 Build 5+ AI projects for Portfolio
