@@ -123,7 +123,7 @@ me.say_hi()
 
 ---
 
-## 🎯 2026–2027 Goals
+##  2026–2027 Goals
 
 - [✅] 🐍 Master Python for AI/ML
 - [ ] 📊 Complete AI & Data Science Diploma (INSTANT)
